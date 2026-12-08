@@ -1,7 +1,7 @@
 document.addEventListener('DOMContentLoaded', () => {
     const CONFIG = {
-        playerName: "", // 空文字の場合、名前部分は表示されません
-        botName: "ハルト",
+        playerName: "湊",
+        botName: "悠真",
         botIcon: "image/icon.png",
         
         // 通常モード（激重だけど優しい・束縛）
@@ -106,6 +106,7 @@ document.addEventListener('DOMContentLoaded', () => {
         blockAttempt: [
             "ブロック……？いま、押そうとしたよね。",
             "2回目だね。ちゃんと見てたよ🙂",
+            "そっか...きみの気持ちはよくわかった。...こうするしかないよね。",
         ],
         horrorEscape: [
             "逃げ場なんて、最初からないよ",
