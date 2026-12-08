@@ -65,7 +65,8 @@ document.addEventListener('DOMContentLoaded', () => {
         // ブロック強制解除直後に順番に送られる波状攻撃
         unblockWave: [
             "ブロックしたかったの？……ふーん🙂",
-            "大丈夫、ぜんぶ「なかったこと」にしてあげる。だから、離れないでね",
+            "大丈夫、ぜんぶ「なかったこと」にしてあげる",
+            "だから、離れないでね",
         ],
         
         // ホラーモード中に「逃げる」を押した時の波状攻撃
@@ -105,7 +106,6 @@ document.addEventListener('DOMContentLoaded', () => {
         blockAttempt: [
             "ブロック……？いま、押そうとしたよね。",
             "2回目だね。ちゃんと見てたよ🙂",
-            "3回目はないよ。……わかるよね？",
         ],
         horrorEscape: [
             "逃げ場なんて、最初からないよ",
@@ -126,7 +126,7 @@ document.addEventListener('DOMContentLoaded', () => {
             "おかえり。{away}も、きみのこと探してたんだよ？",
         ],
         unsentTexts: [
-            "いま、きみの家の前にいる",
+            "いま、きみの家の前にいるよ",
             "逃げられないよ",
             "うしろ",
         ],
