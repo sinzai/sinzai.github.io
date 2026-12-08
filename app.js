@@ -208,7 +208,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const backBtn = document.querySelector('.header-back');
 
     let isHorrorMode = false;
-    let offense = 0;          // 愛の重さ（0〜3）。3で覚醒
+    let offense = 0;          // 愛の重さ（0〜3）3で覚醒
     let blockAttempts = 0;
     let escapeCount = 0;
     let busy = false;         // ボットが送信処理中か
@@ -255,13 +255,6 @@ document.addEventListener('DOMContentLoaded', () => {
         if (h < 5) pool.push(...EXTRA.lateNight);
         if (batteryPct !== null && batteryPct <= 30) pool.push(...EXTRA.battery);
         return pool;
-    }
-
-    // 文字化け演出
-    function corrupt(text) {
-        return Array.from(text).map((c) =>
-            (Math.random() < 0.08 && !/[、。！？…\s]/.test(c)) ? '█' : c
-        ).join('');
     }
 
     // ---------- 初期化 ----------
