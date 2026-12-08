@@ -64,7 +64,6 @@ document.addEventListener('DOMContentLoaded', () => {
         
         // ブロック強制解除直後に順番に送られる波状攻撃
         unblockWave: [
-            "ブロックしたかったの？……ふーん🙂",
             "大丈夫、ぜんぶ「なかったこと」にしてあげる",
             "だから、離れないでね",
         ],
