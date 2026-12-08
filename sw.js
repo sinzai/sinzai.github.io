@@ -1,4 +1,4 @@
-const CACHE_NAME = 'shinzai-chat-v2';
+const CACHE_NAME = 'lime-chat-v2612';
 const urlsToCache = [
   './',
   './index.html',
